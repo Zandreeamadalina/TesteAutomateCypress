@@ -7,3 +7,5 @@ Scopul este de a valida funcționalitățile principale:
 * Procesul de checkout (finalizare și cancel)
 * Logout
 * Functionalitatea Forgot Password
+## Project Structure:
+- cypress/ e2e - Test files
